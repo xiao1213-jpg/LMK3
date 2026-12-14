@@ -1,9 +1,9 @@
 export const invitationShare=Object.freeze({
   title:'私に届いた、王国からの招待状',
-  text:'リトル・ミュー王国から、私宛てにこんな招待状が届きました。よかったら、そっと封を開いてみてください。'
+  text:'リトル・ミュー王国から、私宛てに招待状が届きました。私を案内する猫にも、そっと会ってみてください。'
 });
 
-export const invitationShareSearch='?mode=mobile&share=invitation-v2';
+export const invitationShareSearch='?mode=mobile&share=invitation-v3';
 
 export function invitationResultURL(base,token){
   const url=new URL('index.html',base);
